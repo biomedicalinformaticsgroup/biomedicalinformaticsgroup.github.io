@@ -6,7 +6,7 @@ permalink: /publications/
 
 Doneva SE, Ellendorff TR, Schneider G, Held L, von Wyl V, Simpson TI, Sick B, IneichenLarge BV. Large-Scale Assessment of Animal-to-Human Drug Translation Using Natural Language Processing bioRxiv 2026.05.20.726540; [https://doi.org/10.64898/2026.05.20.726540](https://doi.org/10.64898/2026.05.20.726540) (In Press - eBiomedicine).
 
-Lee C,  Rahmani HA, Gema AP, Xu K, Yilmaz E, Minervini P, Simpson TI, Jin C, Saseendran A. Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training. arXiv 2026. [https://arxiv.org/abs/2611.31427](https://arxiv.org/abs/2611.31427) [pre-print]
+Lee C,  Rahmani HA, Gema AP, Xu K, Yilmaz E, Minervini P, Simpson TI, Jin C, Saseendran A. Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training. arXiv 2026. [https://arxiv.org/abs/2611.31427](https://arxiv.org/abs/2611.31427) [accepted ICLR 2027]
 
 Agasi E, Gourley C, Herrington S, Hollis RL, Simpson TI. The APL Doesn't Fall Far From The Tree: Unsupervised Artefact Prototype Learning in Histopathology. arXiv 2026. [https://arxiv.org/abs/2611.08838](https://arxiv.org/abs/2611.08838) [pre-print]
 
